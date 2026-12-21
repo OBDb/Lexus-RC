@@ -1,0 +1,26 @@
+command_id: 700.708.221071
+test_cases:
+- expected_values:
+    RC_EXHAUST_VVT_TARGET_ANGLE_B1: 0
+  response: '708056210710000'
+- expected_values:
+    RC_EXHAUST_VVT_TARGET_ANGLE_B1: 9.87165
+  response: 7080562107103F3
+- expected_values:
+    RC_EXHAUST_VVT_TARGET_ANGLE_B1: 18.25914
+  response: 70805621071074E
+- expected_values:
+    RC_EXHAUST_VVT_TARGET_ANGLE_B1: 18.71806
+  response: 70805621071077D
+- expected_values:
+    RC_EXHAUST_VVT_TARGET_ANGLE_B1: 21.81333
+  response: 7080562107108BA
+- expected_values:
+    RC_EXHAUST_VVT_TARGET_ANGLE_B1: 26.20724
+  response: 708056210710A7C
+- expected_values:
+    RC_EXHAUST_VVT_TARGET_ANGLE_B1: 39.8186
+  response: 708056210710FEE
+- expected_values:
+    RC_EXHAUST_VVT_TARGET_ANGLE_B1: 41.24418
+  response: '708056210711080'

@@ -1,0 +1,26 @@
+command_id: 700.708.22106F
+test_cases:
+- expected_values:
+    RC_INTAKE_VVT_TARGET_ANGLE_B1: 4.9993
+  response: 7080562106F0200
+- expected_values:
+    RC_INTAKE_VVT_TARGET_ANGLE_B1: 5.41916
+  response: 7080562106F022B
+- expected_values:
+    RC_INTAKE_VVT_TARGET_ANGLE_B1: 11.18983
+  response: 7080562106F047A
+- expected_values:
+    RC_INTAKE_VVT_TARGET_ANGLE_B1: 11.79521
+  response: 7080562106F04B8
+- expected_values:
+    RC_INTAKE_VVT_TARGET_ANGLE_B1: 20.50492
+  response: 7080562106F0834
+- expected_values:
+    RC_INTAKE_VVT_TARGET_ANGLE_B1: 20.79785
+  response: 7080562106F0852
+- expected_values:
+    RC_INTAKE_VVT_TARGET_ANGLE_B1: 27.83787
+  response: 7080562106F0B23
+- expected_values:
+    RC_INTAKE_VVT_TARGET_ANGLE_B1: 29.99577
+  response: 7080562106F0C00

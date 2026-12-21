@@ -1,0 +1,32 @@
+command_id: 700.708.221087
+test_cases:
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 0
+  response: '708056210870000'
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 4.74542
+  response: '7080562108701E6'
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 5.48751
+  response: '708056210870232'
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 11.02384
+  response: '708056210870469'
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 13.02551
+  response: '708056210870536'
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 20.77832
+  response: '708056210870850'
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 22.80928
+  response: '708056210870920'
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 27.61329
+  response: 708056210870B0C
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 28.28703
+  response: 708056210870B51
+- expected_values:
+    RC_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 29.99577
+  response: 708056210870C00

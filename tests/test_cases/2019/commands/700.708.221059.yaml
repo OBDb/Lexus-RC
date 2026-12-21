@@ -1,0 +1,47 @@
+command_id: 700.708.221059
+test_cases:
+- expected_values:
+    RC_ACCEL_PEDAL: 0.00024
+  response: |-
+    708100A621059295129
+    7082151000000000000
+- expected_values:
+    RC_ACCEL_PEDAL: 0.00024
+  response: |-
+    708100A621059295229
+    7082151000000000000
+- expected_values:
+    RC_ACCEL_PEDAL: 0.00024
+  response: |-
+    708100A621059295229
+    7082152000000000000
+- expected_values:
+    RC_ACCEL_PEDAL: 5.63404
+  response: |-
+    708100A621059315929
+    7082152035100000000
+- expected_values:
+    RC_ACCEL_PEDAL: 5.63404
+  response: |-
+    708100A621059315A29
+    708215203CC00000000
+- expected_values:
+    RC_ACCEL_PEDAL: 10.56362
+  response: |-
+    708100A621059386129
+    7082152076600000000
+- expected_values:
+    RC_ACCEL_PEDAL: 16.90165
+  response: |-
+    708100A621059416929
+    70821520C2E00000000
+- expected_values:
+    RC_ACCEL_PEDAL: 18.3101
+  response: |-
+    708100A621059436C29
+    70821520D8A00000000
+- expected_values:
+    RC_ACCEL_PEDAL: 22.53545
+  response: |-
+    708100A621059497129
+    708215210A100000000

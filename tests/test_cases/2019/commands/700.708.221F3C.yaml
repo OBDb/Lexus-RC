@@ -1,0 +1,32 @@
+command_id: 700.708.221F3C
+test_cases:
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 466.3
+  response: 70805621F3C13C7
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 486.6
+  response: 70805621F3C1492
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 572.5
+  response: 70805621F3C17ED
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 578.2
+  response: 70805621F3C1826
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 589.1
+  response: 70805621F3C1893
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 608.3
+  response: 70805621F3C1953
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 657.5
+  response: 70805621F3C1B3F
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 705.9
+  response: 70805621F3C1D23
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 717.2
+  response: 70805621F3C1D94
+- expected_values:
+    RC_CAT_T_BANK_1_SENSOR_1: 772.1
+  response: 70805621F3C1FB9
