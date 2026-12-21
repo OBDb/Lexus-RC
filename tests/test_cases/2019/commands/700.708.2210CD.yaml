@@ -1,0 +1,14 @@
+command_id: 700.708.2210CD
+test_cases:
+- expected_values:
+    RC_LFPS: -2882.9
+  response: 708056210CD8F63
+- expected_values:
+    RC_LFPS: -2867.8
+  response: 708056210CD8FFA
+- expected_values:
+    RC_LFPS: -2862.4
+  response: 708056210CD9030
+- expected_values:
+    RC_LFPS: -2759.9
+  response: 708056210CD9431

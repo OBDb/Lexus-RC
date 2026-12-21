@@ -1,0 +1,29 @@
+command_id: 7D0.7D8.2162
+test_cases:
+- expected_values:
+    RC_PARKING_BRAKE: 0
+  response: 7D8056162010000
+- expected_values:
+    RC_PARKING_BRAKE: 0
+  response: 7D8056162014B00
+- expected_values:
+    RC_PARKING_BRAKE: 0
+  response: 7D8056162015400
+- expected_values:
+    RC_PARKING_BRAKE: 0
+  response: 7D8056162016300
+- expected_values:
+    RC_PARKING_BRAKE: 0
+  response: 7D8056162094A00
+- expected_values:
+    RC_PARKING_BRAKE: 0
+  response: 7D8056162094C00
+- expected_values:
+    RC_PARKING_BRAKE: 0
+  response: 7D8056162094D00
+- expected_values:
+    RC_PARKING_BRAKE: 0
+  response: 7D8056162094F00
+- expected_values:
+    RC_PARKING_BRAKE: 1
+  response: 7D80561620B0000

@@ -1,0 +1,32 @@
+command_id: 700.708.221017
+test_cases:
+- expected_values:
+    RC_INJ_VOL: 0
+  response: '708056210170000'
+- expected_values:
+    RC_INJ_VOL: 1.0225
+  response: 708056210170CC8
+- expected_values:
+    RC_INJ_VOL: 1.04188
+  response: 708056210170D06
+- expected_values:
+    RC_INJ_VOL: 1.0775
+  response: 708056210170D78
+- expected_values:
+    RC_INJ_VOL: 1.16406
+  response: 708056210170E8D
+- expected_values:
+    RC_INJ_VOL: 1.37781
+  response: '708056210171139'
+- expected_values:
+    RC_INJ_VOL: 1.39906
+  response: 70805621017117D
+- expected_values:
+    RC_INJ_VOL: 1.65469
+  response: 7080562101714AF
+- expected_values:
+    RC_INJ_VOL: 1.9725
+  response: 7080562101718A8
+- expected_values:
+    RC_INJ_VOL: 3.30531
+  response: '708056210172951'

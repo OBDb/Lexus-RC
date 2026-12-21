@@ -1,0 +1,30 @@
+command_id: 701.709.220103
+test_cases:
+- expected_values:
+    RC_ODO_RAW: 42425
+    RC_ODO_UNIT: KM
+  response: 709076201030100A5B9
+- expected_values:
+    RC_ODO_RAW: 42431
+    RC_ODO_UNIT: KM
+  response: 709076201030100A5BF
+- expected_values:
+    RC_ODO_RAW: 42432
+    RC_ODO_UNIT: KM
+  response: 709076201030100A5C0
+- expected_values:
+    RC_ODO_RAW: 42433
+    RC_ODO_UNIT: KM
+  response: 709076201030100A5C1
+- expected_values:
+    RC_ODO_RAW: 42434
+    RC_ODO_UNIT: KM
+  response: 709076201030100A5C2
+- expected_values:
+    RC_ODO_RAW: 42435
+    RC_ODO_UNIT: KM
+  response: 709076201030100A5C3
+- expected_values:
+    RC_ODO_RAW: 42436
+    RC_ODO_UNIT: KM
+  response: 709076201030100A5C4
